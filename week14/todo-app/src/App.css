@@ -1,0 +1,114 @@
+/* Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #6dd5ed, #2193b0);
+}
+
+/* Main Container */
+.container {
+  width: 420px;
+  margin: 60px auto;
+  text-align: center;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h2 {
+  color: #2193b0;
+  margin-bottom: 20px;
+}
+
+/* Input Section */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Inputs */
+.input-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Add Button */
+.input-box button {
+  width: 95%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #2193b0;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.input-box button:hover {
+  background: #17627a;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Each Task */
+li {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 6px;
+}
+
+/* Task text */
+li span {
+  flex: 1;
+  margin-left: 10px;
+  text-align: left;
+}
+
+/* Completed task */
+.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Date */
+small {
+  margin-left: 10px;
+  color: #555;
+}
+
+/* Delete button */
+li button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+li button:hover {
+  background: darkred;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}

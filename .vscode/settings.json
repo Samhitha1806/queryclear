@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        ".",
+        "week7\\src"
+    ],
+    "java.project.referencedLibraries": [
+        "week7\\WEB-INF\\lib\\mysql-connector-j-9.6.0.jar",
+        "c:\\Users\\HP\\Downloads\\apache-tomcat-10.1.54-windows-x64\\apache-tomcat-10.1.54\\lib\\servlet-api.jar"
+    ]
+}

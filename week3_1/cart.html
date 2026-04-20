@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"><title>Cart</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body onload="loadCart()">
+<nav>
+  <span class="brand">Shop</span>
+  <ul>
+    <li><a href="index.html">Login</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="catalog.html">Catalog</a></li>
+    <li><a href="cart.html">Cart(<span id="count">0</span>)</a></li>
+  </ul>
+</nav>
+<div class="cart">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <button class="btn-danger" onclick="checkout()">Checkout</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

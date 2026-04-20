@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"><title>Register</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body onload="showCount()">
+<nav>
+  <span class="brand">Shop</span>
+  <ul>
+    <li><a href="index.html">Login</a></li>
+    <li><a href="register.html">Register</a></li>
+    <li><a href="catalog.html">Catalog</a></li>
+    <li><a href="cart.html">Cart(<span id="count">0</span>)</a></li>
+  </ul>
+</nav>
+<div class="container">
+  <h2>Register</h2>
+  <input id="ruser" placeholder="Username">
+  <input id="rpass" type="password" placeholder="Password">
+  <button class="btn-success" onclick="registerUser()">Register</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

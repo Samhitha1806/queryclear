@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Weather Graph</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body style="background:linear-gradient(#74b9ff,#0984e3); font-family:Arial; text-align:center; padding:20px;">
+
+<div style="background:white; padding:20px; border-radius:10px; max-width:800px; margin:auto; box-shadow:0 0 10px #555;">
+
+<h2>🌤️ Weather Forecast Graph (ES6)</h2>
+
+<input id="city" placeholder="Enter city" value="Hyderabad" style="padding:8px; width:60%;">
+<button onclick="getWeather()" style="padding:8px 15px; background:#00b894; color:white; border:none;">Fetch Weather</button>
+
+<p id="msg"></p>
+
+<canvas id="chart"></canvas>
+
+</div>
+
+<script>
+
+// 🔹 Async/Await (ES6)
+const getWeather = async () => {
+  let city = document.getElementById("city").value;
+  let apiKey = "ea29d98108349015884902831c867538";   // 🔥 replace this
+
+  try {
+    document.getElementById("msg").innerText = "Loading...";
+
+    let res = await fetch(
+      `https://api.openweathermap.org/data/2.5/forecast?q=${city}&appid=${apiKey}&units=metric`
+    );
+
+    if (!res.ok) throw "City not found";
+
+    let data = await res.json();
+
+    // extract data
+    let temps = data.list.slice(0,8).map(i => i.main.temp);
+    let labels = data.list.slice(0,8).map(i => i.dt_txt);
+
+    drawChart(labels, temps);
+
+    document.getElementById("msg").innerText = "Loaded";
+
+  } catch (e) {
+    document.getElementById("msg").innerText = e;
+  }
+};
+
+// 🔹 Arrow Function + Graph
+const drawChart = (labels, temps) => {
+  new Chart(document.getElementById("chart"), {
+    type: 'line',
+    data: {
+      labels: labels,
+      datasets: [{
+        label: "Temperature °C",
+        data: temps,
+        borderColor: "#3498db",
+        backgroundColor: "rgba(52,152,219,0.3)",
+        tension: 0.4,
+        fill: true,
+        pointRadius: 4
+      }]
+    },
+    options: {
+      responsive: true,
+      plugins: {
+        legend: {
+          display: true
+        }
+      },
+      scales: {
+        x: {
+          title: {
+            display: true,
+            text: "Date Time"
+          }
+        },
+        y: {
+          title: {
+            display: true,
+            text: "Temperature °C"
+          }
+        }
+      }
+    }
+  });
+};
+
+</script>
+
+</body>
+</html>
+//open with live server

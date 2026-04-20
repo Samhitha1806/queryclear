@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav{
+
+     background:blueviolet;
+     display:flex;
+     justify-content: space-between;
+     color: rgb(248, 246, 243);
+     align-items: center;
+     padding: 15px 20px;
+
+}
+
+nav b{
+    font-size: 20px;
+}
+
+nav a{
+    color:white;
+    text-decoration: none;
+    margin-left:20px;
+    padding:6px 10px;
+    border-radius:6px;
+}
+
+nav a:hover{
+    background:#3e3e5e;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-box{
+    max-width:300px;
+    margin:auto;
+    text-align:center;
+}
+
+input{
+
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+    border:1px solid #bbb;
+    border-radius:6px;
+}
+
+button{
+
+    padding:10px 16px;
+    background:rgb(78, 6, 6);
+    cursor:pointer;
+    color:white;
+    border-radius:6px;
+}
+ 
+button:hover {
+        background: rgb(241, 176, 187);
+}
+
+.gird{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px 1fr));
+    gap:25px;
+}
+
+.card{
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.card img{
+
+    object-fit:contain;
+    height:160px;
+    border-radius:8px;
+    margin-bottom:10px;
+    width:100%;
+}
+
+.cart-item{
+    display:grid;
+    grid-template-columns: 2fr 1fr auto;
+    gap:10px;
+    align-items:center;
+    border:1px solid #ddd;
+    border-radius: 10px;
+    padding:12px 6px;
+    margin-bottom:10px;
+
+}
+
+@media(max-width:600px){
+    nav{
+        flex-direction: column;
+        gap:10px;
+    }
+}
+
